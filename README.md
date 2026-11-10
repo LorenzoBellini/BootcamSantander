@@ -1,4 +1,4 @@
-# BootcamSantander
+# Bootcamp Santander
 Projetos desenvolvidos durante o Bootcamp Santander
 
 ## Desafios de projeto!
